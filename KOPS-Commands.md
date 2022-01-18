@@ -1,4 +1,5 @@
-# kops create cluster --name kloudjunction.xyz --state=s3://kloudjunction.xyz --zones=us-east-1a --node-count=0 --node-size=t2.micro --node-volume-size 0 --master-size=t2.medium  --master-volume-size 10 --dns-zone=kloudjunction.xyz
+
+kops create cluster --name kloudjunction.xyz --state=s3://kloudjunction.xyz --zones=us-east-1a --node-count=0 --node-size=t2.micro --node-volume-size 0 --master-size=t2.medium  --master-volume-size 10 --dns-zone=kloudjunction.xyz
 
 
  * list clusters with: kops get cluster
