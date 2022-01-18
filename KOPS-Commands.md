@@ -25,3 +25,4 @@ vi .bashrc
    export KOPS_STATE_STORE=s3://kloudjunction.xyz
    export NAME=kloudjunction.xyz
    alias ku='kubectl'
+source .bashrc
