@@ -1,0 +1,16 @@
+# kops create cluster --name kloudjunction.xyz --state=s3://kloudjunction.xyz --zones=us-east-1a --node-count=0 --node-size=t2.micro --node-volume-size 0 --master-size=t2.medium  --master-volume-size 10 --dns-zone=kloudjunction.xyz
+
+
+ * list clusters with: kops get cluster
+ * edit this cluster with: kops edit cluster kloudjunction.xyz
+ * edit your node instance group: kops edit ig --name=kloudjunction.xyz nodes-us-east-1a
+ * edit your master instance group: kops edit ig --name=kloudjunction.xyz master-us-east-1a
+After editing run 
+# kops update cluster --name=kloudjunction.xyz --state=s3://kloudjunction.xyz --yes
+kops update cluster $NAME => to preview changes
+kops update cluster $NAME --yes => to apply changes
+kops rolling-update cluster $NAME => to preview changes
+kops rolling-update cluster $NAME --yes => to apply changes
+
+
+https://kops.sigs.k8s.io/operations/rolling-update/
