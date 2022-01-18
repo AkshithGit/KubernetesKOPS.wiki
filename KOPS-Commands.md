@@ -19,3 +19,4 @@ kops rolling-update cluster $NAME --yes => to apply changes
 https://kops.sigs.k8s.io/operations/rolling-update/
 
 export KOPS_STATE_STORE=s3://kloudjunction.xyz
+export NAME=kloudjunction.xyz
