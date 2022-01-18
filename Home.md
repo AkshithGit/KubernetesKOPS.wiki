@@ -7,12 +7,18 @@ Here we are going to learn how to create kubernetes cluster using KOPS(Kubernete
 4. Management Server - t2.micro  - for kops
 5. KOPS Binary (cluster management) & Kubectl Binary (for cluster operations) 
 Repo: https://github.com/kubernetes/kops/releases
-https://github.com/kubernetes/kops/releases/download/v1.20.1/kops-linux-amd64
+wget https://github.com/kubernetes/kops/releases/download/v1.20.1/kops-linux-amd64
+
 chmod 700 kops-linux-amd64
+
 mv kops-linux-amd64 /usr/local/bin/kops
+
 curl -LO "https://dl.k8s.io/release/$(curl -L -s https://dl.k8s.io/release/stable.txt)/bin/linux/amd64/kubectl"
+
 chmod 700 kubectl
+
 mv kubectl /usr/local/bin/
+
 kubectl
 
 
