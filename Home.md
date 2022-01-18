@@ -25,10 +25,15 @@ kubectl
 6. SSH Private and Public keys : for assigning to master and server nodes 
 ssh-keygen -- for the master and nodes login
 7. AWS Access and secret key, AWS CLI
+
 sudo apt install unzip -y 
+
 curl "https://awscli.amazonaws.com/awscli-exe-linux-x86_64.zip" -o "awscliv2.zip"
+
 unzip awscliv2.zip
+
 sudo ./aws/install
+
 aws configure 
 Enter access key and secret key
 
