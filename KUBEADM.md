@@ -28,7 +28,7 @@ echo "deb [signed-by=/usr/share/keyrings/kubernetes-archive-keyring.gpg] https:/
 sudo apt-get update
 sudo apt-get install -y kubelet kubeadm kubectl
 sudo apt-mark hold kubelet kubeadm kubectl
--for kubelet unhealthy
+-for kubelet unhealthy -- troubleshoot -- cgroup
 vi /etc/docker/daemon.json
 {
     "exec-opts": ["native.cgroupdriver=systemd"]
@@ -49,6 +49,7 @@ curl https://docs.projectcalico.org/manifests/calico.yaml -O
 kubectl apply -f calico.yaml
 
 ===============================master-end===========================================
+Troubleshooting websites
 https://github.com/projectcalico/calico/issues/4197
 https://projectcalico.docs.tigera.io/archive/v3.17/networking/migrate-pools
 
